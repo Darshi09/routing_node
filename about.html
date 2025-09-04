@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - DripRide</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f9f9f9;
+        color: #333;
+      }
+
+      /* Navbar (same as homepage for consistency) */
+      header {
+        background: #0d1b2a;
+        color: #fff;
+        padding: 15px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      header h1 {
+        font-size: 24px;
+        font-weight: bold;
+      }
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+      nav ul li {
+        margin-left: 25px;
+      }
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 16px;
+        transition: 0.3s;
+      }
+      nav ul li a:hover {
+        color: #f4a261;
+      }
+
+      /* Hero Banner */
+      .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1502877338535-766e1452684a")
+            center/cover no-repeat;
+        color: #fff;
+        text-align: center;
+        padding: 100px 20px;
+      }
+      .hero h2 {
+        font-size: 42px;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+      .hero p {
+        font-size: 18px;
+        max-width: 700px;
+        margin: auto;
+      }
+
+      /* About Section */
+      .about {
+        padding: 60px 8%;
+        text-align: center;
+      }
+      .about h3 {
+        font-size: 32px;
+        color: #0d1b2a;
+        margin-bottom: 20px;
+      }
+      .about p {
+        font-size: 16px;
+        color: #555;
+        line-height: 1.7;
+        max-width: 800px;
+        margin: auto;
+        margin-bottom: 20px;
+      }
+
+      /* Team Section */
+      .team {
+        padding: 60px 8%;
+        text-align: center;
+        background: #fff;
+      }
+      .team h3 {
+        font-size: 30px;
+        color: #0d1b2a;
+        margin-bottom: 20px;
+      }
+      .team-members {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+        margin-top: 20px;
+      }
+      .member {
+        background: #f4f4f4;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      }
+      .member img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%; /* Circle */
+        object-fit: cover;
+        margin-bottom: 15px;
+      }
+
+      .member h4 {
+        margin: 10px 0 5px;
+        font-size: 18px;
+        color: #0d1b2a;
+      }
+      .member p {
+        font-size: 14px;
+        color: #555;
+      }
+
+      /* Footer (Bigger) */
+      footer {
+        background: #0d1b2a;
+        color: #fff;
+        padding: 50px 8% 20px;
+      }
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        margin-bottom: 30px;
+      }
+      .footer-content h4 {
+        font-size: 18px;
+        margin-bottom: 15px;
+        color: #f4a261;
+      }
+      .footer-content p,
+      .footer-content a {
+        font-size: 14px;
+        color: #ccc;
+        text-decoration: none;
+        display: block;
+        margin-bottom: 8px;
+        transition: 0.3s;
+      }
+      .footer-content a:hover {
+        color: #fff;
+      }
+      .social-icons a {
+        display: inline-block;
+        margin-right: 12px;
+        font-size: 18px;
+        color: #f4a261;
+        transition: 0.3s;
+      }
+      .social-icons a:hover {
+        color: #fff;
+      }
+      .footer-bottom {
+        text-align: center;
+        font-size: 13px;
+        border-top: 1px solid #333;
+        padding-top: 15px;
+        color: #aaa;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <h1>DripRide</h1>
+      <nav>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/feature">Features</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h2>About DripRide</h2>
+      <p>
+        Your trusted platform for hourly vehicle rentals. Reliable, affordable,
+        and always on time.
+      </p>
+    </section>
+
+    <!-- About Content -->
+    <section class="about">
+      <h3>Who We Are</h3>
+      <p>
+        DripRide was founded with one mission: to make vehicle rentals
+        affordable, flexible, and accessible for everyone. Whether you need a
+        bike for a quick ride, a scooter for city commuting, or a car for a
+        family trip, we’ve got you covered.
+      </p>
+      <p>
+        We believe in transparency, reliability, and customer satisfaction. Our
+        simple booking system ensures that you can rent a vehicle within minutes
+        and pay only for the time you use it.
+      </p>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team">
+      <h3>Meet Our Team</h3>
+      <div class="team-members">
+        <div class="member">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9cifDoqiWtkGYrR1HiX8rWCf6HTsV7UPWQA&s"
+            alt="Team Member"
+          />
+          <h4>Jignesh Shah</h4>
+          <p>Founder & CEO</p>
+        </div>
+        <div class="member">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR44lEcI415dtiAQ_zAJblg-hixKAb07PfUCw&s"
+            alt="Team Member"
+          />
+          <h4>Darshi Shah</h4>
+          <p>Operations Manager</p>
+        </div>
+        <div class="member">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxveIeekfYN1ao50UolD_yW-9fdkpmV0HpWg&s"
+            alt="Team Member"
+          />
+          <h4>Kamini Shah</h4>
+          <p>Tech Lead</p>
+        </div>
+        <div class="member">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShwIjMMGGKfEHrawR7b3xPPj1mCVe0UFwyjQ&s"
+            alt="Team Member"
+          />
+          <h4>Mahi Shah</h4>
+          <p>Customer Success Head</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div>
+          <h4>About DripRide</h4>
+          <p>
+            DripRide offers flexible hourly vehicle rentals with transparent
+            pricing and reliable service.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="/">Home</a>
+          <a href="/about">About</a>
+          <a href="/feature">Features</a>
+          <a href="/contact">Contact</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Ahmedabad, India</p>
+          <p><i class="fas fa-phone"></i> +91 1234567890</p>
+          <p><i class="fas fa-envelope"></i> support@dripride.com</p>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 DripRide. All Rights Reserved.</div>
+    </footer>
+  </body>
+</html>

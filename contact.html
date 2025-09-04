@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - DripRide</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+    nav ul li {
+      margin-left: 25px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #f4a261;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmuEuuhwRw_GT3tn2zBHO1dKb5kE_Q0zesDw&s") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Contact Info */
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 60px 8%;
+      text-align: center;
+    }
+    .info-box {
+      background: #fff;
+      padding: 25px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+    .info-box:hover {
+      transform: translateY(-5px);
+    }
+    .info-box i {
+      font-size: 30px;
+      color: #e76f51;
+      margin-bottom: 10px;
+    }
+    .info-box h4 {
+      margin-bottom: 8px;
+      font-size: 20px;
+      color: #0d1b2a;
+    }
+    .info-box p {
+      font-size: 15px;
+      color: #555;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      padding: 60px 8%;
+      background: #fff;
+      text-align: center;
+    }
+    .contact-form h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #0d1b2a;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: grid;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      width: 100%;
+    }
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+    button {
+      background: #f4a261;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #e76f51;
+    }
+
+    /* Map Section */
+    .map {
+      padding: 0 8% 60px;
+    }
+    .map iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 50px 8% 20px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+    .footer-content h4 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #f4a261;
+    }
+    .footer-content p,
+    .footer-content a {
+      font-size: 14px;
+      color: #ccc;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+      transition: 0.3s;
+    }
+    .footer-content a:hover {
+      color: #fff;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin-right: 12px;
+      font-size: 18px;
+      color: #f4a261;
+      transition: 0.3s;
+    }
+    .social-icons a:hover {
+      color: #fff;
+    }
+    .footer-bottom {
+      text-align: center;
+      font-size: 13px;
+      border-top: 1px solid #333;
+      padding-top: 15px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>DripRide</h1>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/feature">Features</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Reach out anytime for support or inquiries.</p>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="contact-info">
+    <div class="info-box">
+      <i class="fas fa-map-marker-alt"></i>
+      <h4>Our Location</h4>
+      <p>Ahmedabad, Gujarat, India</p>
+    </div>
+    <div class="info-box">
+      <i class="fas fa-phone"></i>
+      <h4>Call Us</h4>
+      <p>+91 98765 43210</p>
+    </div>
+    <div class="info-box">
+      <i class="fas fa-envelope"></i>
+      <h4>Email Us</h4>
+      <p>support@dripride.com</p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form">
+    <h3>Send Us a Message</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Subject" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Map -->
+  <section class="map">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.1847625071137!2d72.57136207528841!3d23.041011379154754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84fbb9b8b4c7%3A0xa1a36eb6a3d2a58d!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1704567891234" 
+      allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <h4>About DripRide</h4>
+        <p>DripRide offers flexible hourly vehicle rentals with transparent pricing and reliable service.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/feature">Features</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Ahmedabad, India</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-envelope"></i> support@dripride.com</p>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 DripRide. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
